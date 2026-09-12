@@ -1,0 +1,22 @@
+# URLs limpas (sem .html) + 301 das versoes antigas
+RewriteEngine On
+
+# 1. Redireciona /pagina.html -> /pagina (301, uma vez so)
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# 2. Serve internamente /pagina a partir de pagina.html
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+# 3. A calculadora de salario liquido virou a home
+RewriteRule ^calculadora-salario-liquido/?$ / [R=301,L]
+
+# 4. Cache dos assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

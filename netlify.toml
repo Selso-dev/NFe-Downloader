@@ -1,0 +1,16 @@
+[build]
+  publish = "."
+
+# URLs limpas: /calculadora-ferias serve calculadora-ferias.html
+[build.processing]
+  skip_processing = false
+
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

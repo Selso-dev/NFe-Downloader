@@ -1,0 +1,116 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/calculadora-13-salario.html",
+      "destination": "/calculadora-13-salario",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-aviso-previo.html",
+      "destination": "/calculadora-aviso-previo",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-clt-x-pj.html",
+      "destination": "/calculadora-clt-x-pj",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-ferias.html",
+      "destination": "/calculadora-ferias",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-fgts.html",
+      "destination": "/calculadora-fgts",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-hora-extra.html",
+      "destination": "/calculadora-hora-extra",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-inss.html",
+      "destination": "/calculadora-inss",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-inss-autonomo-mei.html",
+      "destination": "/calculadora-inss-autonomo-mei",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-irrf.html",
+      "destination": "/calculadora-irrf",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-rescisao-clt.html",
+      "destination": "/calculadora-rescisao-clt",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-salario-bruto.html",
+      "destination": "/calculadora-salario-bruto",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-seguro-desemprego.html",
+      "destination": "/calculadora-seguro-desemprego",
+      "permanent": true
+    },
+    {
+      "source": "/calendario-clt-2026.html",
+      "destination": "/calendario-clt-2026",
+      "permanent": true
+    },
+    {
+      "source": "/como-calculamos.html",
+      "destination": "/como-calculamos",
+      "permanent": true
+    },
+    {
+      "source": "/contato.html",
+      "destination": "/contato",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-privacidade.html",
+      "destination": "/politica-de-privacidade",
+      "permanent": true
+    },
+    {
+      "source": "/sobre.html",
+      "destination": "/sobre",
+      "permanent": true
+    },
+    {
+      "source": "/tabela-inss-2026.html",
+      "destination": "/tabela-inss-2026",
+      "permanent": true
+    },
+    {
+      "source": "/tabela-irrf-2026.html",
+      "destination": "/tabela-irrf-2026",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-salario-liquido.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-salario-liquido",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

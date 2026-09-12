@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Sem parametros de compartilhamento no indice: as URLs com ?bruto=...
+# sao variacoes do mesmo conteudo e diluem o rastreamento.
+Disallow: /*?*bruto=
+Disallow: /*?*liquido=
+Disallow: /*?*media=
+Disallow: /*?*salarioCLT=
+Disallow: /*?*rendimento=
+
+Sitemap: https://www.suacalculadoraclt.com.br/sitemap.xml

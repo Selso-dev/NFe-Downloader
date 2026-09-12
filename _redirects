@@ -1,0 +1,25 @@
+# URLs antigas com .html -> versao limpa (301 permanente)
+/calculadora-13-salario.html   /calculadora-13-salario   301!
+/calculadora-aviso-previo.html   /calculadora-aviso-previo   301!
+/calculadora-clt-x-pj.html   /calculadora-clt-x-pj   301!
+/calculadora-ferias.html   /calculadora-ferias   301!
+/calculadora-fgts.html   /calculadora-fgts   301!
+/calculadora-hora-extra.html   /calculadora-hora-extra   301!
+/calculadora-inss.html   /calculadora-inss   301!
+/calculadora-inss-autonomo-mei.html   /calculadora-inss-autonomo-mei   301!
+/calculadora-irrf.html   /calculadora-irrf   301!
+/calculadora-rescisao-clt.html   /calculadora-rescisao-clt   301!
+/calculadora-salario-bruto.html   /calculadora-salario-bruto   301!
+/calculadora-seguro-desemprego.html   /calculadora-seguro-desemprego   301!
+/calendario-clt-2026.html   /calendario-clt-2026   301!
+/como-calculamos.html   /como-calculamos   301!
+/contato.html   /contato   301!
+/politica-de-privacidade.html   /politica-de-privacidade   301!
+/sobre.html   /sobre   301!
+/tabela-inss-2026.html   /tabela-inss-2026   301!
+/tabela-irrf-2026.html   /tabela-irrf-2026   301!
+
+# A calculadora de salario liquido virou a home
+/calculadora-salario-liquido.html   /   301!
+/calculadora-salario-liquido   /   301!
+/index.html   /   301!
